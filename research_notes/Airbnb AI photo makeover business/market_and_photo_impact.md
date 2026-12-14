@@ -195,7 +195,7 @@ Suggested targeting pipeline (my design, not sourced practice):
 6. Filter by host listing count (1-8 for one-off packs; 21+ for a property-manager channel).
 
 Additional notes:
-- Review velocity (reviews per month) is a more robust booking proxy than calendar availability, because it can't be faked by host blocks. A common industry heuristic is that roughly 30-70% of stays leave a review (unverified; see Gaps). Combine both signals.
+- Review velocity (reviews per month) is a more robust booking proxy than calendar availability, because it can't be faked by host blocks. It needs a review-to-stay ratio to convert into nights (see Gaps). Combine both signals.
 - Sponsored listings and AI summaries mean visibility will increasingly be **bought or algorithmically mediated**. Strong photos are still the main free lever for click-through.
 
 ### Gaps
